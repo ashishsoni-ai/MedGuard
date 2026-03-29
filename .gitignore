@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Environment variables — NEVER upload your API keys!
+.env
+
+# YOLO model weights (too large for GitHub)
+*.pt
+*.onnx
+
+# Data & Results
+data/scenarios/
+data/results/
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Garbage folder from zip bug
+{agents,core,config,logs,data/
